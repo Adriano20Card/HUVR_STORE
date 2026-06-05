@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HUVR Store | Streetwear & Life Style</title>
+<meta name="description" content="Compre um estilo de vida, não tenha medo de viver o extraordinário, só na HUVR você encontra droop com estilo e qualidade, conectamos estilo com visão.">
+<meta name="keywords" content="droop 2026, coleção new 2026, , streetwear, skate, rua">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Archivo+Black&family=Archivo:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-logo">
+    <span>H</span><span>U</span><span>V</span><span>R</span>
+  </div>
+  <div class="loader-bar"></div>
+  <div class="loader-text">Carregando coleção</div>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- MENU OVERLAY -->
+<div class="menu-overlay" id="menuOverlay">
+  <button class="close-menu" id="closeMenu">× Fechar</button>
+  <ul class="overlay-links">
+    <li><a href="produtos.html">Masculino</a></li>
+    <li><a href="produtos.html">Feminino</a></li>
+    <li><a href="produtos.html">Skate</a></li>
+    <li><a href="produtos.html">Sale</a></li>
+    <li><a href="sobre.html">Sobre</a></li>
+  </ul>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">HUVR</a>
+  <ul class="nav-links">
+    <li><a href="produtos.html">Masculino</a></li>
+    <li><a href="produtos.html">Feminino</a></li>
+    <li><a href="produtos.html">Skate</a></li>
+    <li><a href="produtos.html">Marcas</a></li>
+    <li><a href="produtos.html">Sale</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="produtos.html">Buscar</a>
+    <a href="produtos.html">Conta</a>
+    <a href="carrinho.html" class="cart-btn" id="cartBtn">
+    Carrinho (0)</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-tag">Nova Coleção — SS25</div>
+    <h1 class="hero-title">
+      <span>VISTA</span>
+      <span class="outline">SUA</span>
+      <span>ATITUDE</span>
+    </h1>
+    <p class="hero-desc">Streetwear feito pra quem vive na rua. Roupas para quem não pede licença pra existir.</p>
+    <div class="hero-cta">
+      <a href="#" class="btn-primary"><span>Explorar Coleção</span></a>
+      <a href="#" class="btn-ghost">
+        Ver lookbook
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img
+      class="hero-img"
+      id="heroImg"
+      src="assets/images/hero_streetwear.jpg"
+      alt="Hero streetwear"
+      onload="this.classList.add('loaded')"
+    >
+    <div class="hero-img-overlay"></div>
+    <div class="hero-counter">01</div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track" id="marquee">
+    <div class="marquee-item">Supreme <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Streetwear <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Skate Culture <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Unissex <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Drop Semanal <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Frete Grátis <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Novos Drops <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Style is Rebellion <span class="marquee-dot"></span></div>
+    <!-- duplicado para loop contínuo -->
+    <div class="marquee-item">Supreme <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Streetwear <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Skate Culture <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Unissex <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Drop Semanal <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Frete Grátis <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Novos Drops <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Style is Rebellion <span class="marquee-dot"></span></div>
+  </div>
+</div>
+
+<!-- FEATURED PRODUCTS -->
+<section class="products-section reveal">
+  <div class="section-header">
+    <div>
+      <div class="section-label">Destaque</div>
+      <h2 class="section-title">Em Alta<br><span class="outline">Agora</span></h2>
+    </div>
+    <a href="#" class="btn-ghost reveal reveal-delay-2">
+      Ver tudo
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </div>
+  <div class="products-grid">
+    <div class="product-card featured reveal">
+      <img class="product-card-img" src="assets/images/hoodie_oversized.jpg" alt="Hoodie HUVR">
+      <div class="product-card-overlay"></div>
+      <div class="product-card-info">
+        <span class="product-badge">New Drop</span>
+        <div class="product-name">Hoodie HUVR Oversized</div>
+        <div class="product-meta">
+          <span class="product-price">R$ 249,90</span>
+          <button class="product-add">+ Adicionar</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-1">
+      <img class="product-card-img" src="assets/images/conj_nike.jpg" alt="Tênis Skate">
+      <div class="product-card-overlay"></div>
+      <div class="product-card-info">
+        <span class="product-badge">Bestseller</span>
+        <div class="product-name">Conj. Nike Camisa Básica e Tênis Air Force</div>
+        <div class="product-meta">
+          <span class="product-price">R$ 399,90</span>
+          <button class="product-add">+ Adicionar</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2">
+      <img class="product-card-img" src="assets/images/jordan_nike.jpg" alt="Camiseta">
+      <div class="product-card-overlay"></div>
+      <div class="product-card-info">
+        <div class="product-name">Tênis Nike Jordan Vol.3</div>
+        <div class="product-meta">
+          <span class="product-price">R$ 899,90</span>
+          <button class="product-add">+ Adicionar</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-1">
+      <img class="product-card-img" src="assets/images/camisa_huvr.jpg" alt="Calça Cargo">
+      <div class="product-card-overlay"></div>
+      <div class="product-card-info">
+        <span class="product-badge">−30%</span>
+        <div class="product-name">Camisa Sort Kat Streetwear </div>
+        <div class="product-meta">
+          <span class="product-price">R$ 189,90</span>
+          <button class="product-add">+ Adicionar</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card reveal reveal-delay-2">
+      <img class="product-card-img" src="assets/images/jaqueta_couro.jpg" alt="Boné">
+      <div class="product-card-overlay"></div>
+      <div class="product-card-info">
+        <div class="product-name">Jaqueta de Couro HUVR</div>
+        <div class="product-meta">
+          <span class="product-price">R$ 289,90</span>
+          <button class="product-add">+ Adicionar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories-section reveal">
+  <div class="section-header">
+    <div>
+      <div class="section-label">Explore</div>
+      <h2 class="section-title">Por<br><span class="outline">Categoria</span></h2>
+    </div>
+  </div>
+  <div class="categories-grid">
+    <div class="cat-card reveal">
+      <div class="cat-bg">
+        <div class="cat-pattern">M</div>
+      </div>
+      <div class="cat-card-content">
+        <div class="cat-icon"></div>
+        <div class="cat-name">MASC</div>
+        <div class="cat-count">+140 produtos</div>
+      </div>
+      <div class="cat-arrow">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <path d="M2 12L12 2M12 2H4M12 2v8" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+    <div class="cat-card reveal reveal-delay-1">
+      <div class="cat-bg">
+        <div class="cat-pattern">F</div>
+      </div>
+      <div class="cat-card-content">
+        <div class="cat-icon"></div>
+        <div class="cat-name">FEM</div>
+        <div class="cat-count">+120 produtos</div>
+      </div>
+      <div class="cat-arrow">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <path d="M2 12L12 2M12 2H4M12 2v8" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+    <div class="cat-card reveal reveal-delay-2">
+      <div class="cat-bg">
+        <div class="cat-pattern">SK</div>
+      </div>
+      <div class="cat-card-content">
+        <div class="cat-icon"></div>
+        <div class="cat-name">SKATE</div>
+        <div class="cat-count">+80 produtos</div>
+      </div>
+      <div class="cat-arrow">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <path d="M2 12L12 2M12 2H4M12 2v8" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+    <div class="cat-card reveal reveal-delay-3">
+      <div class="cat-bg">
+        <div class="cat-pattern">AC</div>
+      </div>
+      <div class="cat-card-content">
+        <div class="cat-icon"></div>
+        <div class="cat-name">ACESSÓRIOS</div>
+        <div class="cat-count">+60 produtos</div>
+      </div>
+      <div class="cat-arrow">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+          <path d="M2 12L12 2M12 2H4M12 2v8" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND STATEMENT -->
+<div class="statement-section reveal">
+  <div class="statement-eyebrow">Nossa filosofia</div>
+  <h2 class="statement-text">Não é só roupa. É <em>manifesto</em>.</h2>
+  <p class="statement-sub">Nascemos na rua, vivemos do asfalto. Cada peça é construída pra durar tanto quanto a sua atitude.</p>
+</div>
+
+<!-- NEW ARRIVALS -->
+<section class="arrivals-section reveal">
+  <div class="section-header">
+    <div>
+      <div class="section-label">Semana</div>
+      <h2 class="section-title">Novos<br><span class="outline">Drops</span></h2>
+    </div>
+    <a href="#" class="btn-ghost">
+      Ver todos
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </div>
+  <div class="arrivals-scroll" id="arrivalsScroll">
+    <div class="arrival-card">
+      <img class="arrival-card-img" src="assets/images/macacao_huvr.jpg" alt="">
+      <div class="arrival-info">
+        <div class="arrival-info-row">
+          <div class="arrival-name">Vestido Macacão Longo</div>
+          <div class="arrival-price">R$ 329,90</div>
+        </div>
+        <div class="arrival-cat">Masculino · Jaquetas</div>
+      </div>
+    </div>
+    <div class="arrival-card">
+      <img class="arrival-card-img" src="assets/images/vestido_street_cut.jpg" alt="">
+      <div class="arrival-info">
+        <div class="arrival-info-row">
+          <div class="arrival-name">Vestido Street Cut</div>
+          <div class="arrival-price">R$ 189,90</div>
+        </div>
+        <div class="arrival-cat">Feminino · Vestidos</div>
+      </div>
+    </div>
+    <div class="arrival-card">
+      <img class="arrival-card-img" src="assets/images/sweatshirt_raw.jpg" alt="">
+      <div class="arrival-info">
+        <div class="arrival-info-row">
+          <div class="arrival-name">Sweatshirt HUVR Raw</div>
+          <div class="arrival-price">R$ 219,90</div>
+        </div>
+        <div class="arrival-cat">Unissex · Moletom</div>
+      </div>
+    </div>
+    <div class="arrival-card">
+      <img class="arrival-card-img" src="assets/images/tenis_runner.jpg" alt="">
+      <div class="arrival-info">
+        <div class="arrival-info-row">
+          <div class="arrival-name">Tênis Runner Branco</div>
+          <div class="arrival-price">R$ 449,90</div>
+        </div>
+        <div class="arrival-cat">Unissex · Calçados</div>
+      </div>
+    </div>
+    <div class="arrival-card">
+      <img class="arrival-card-img" src="assets/images/bermuda_cargo.jpg" alt="">
+      <div class="arrival-info">
+        <div class="arrival-info-row">
+          <div class="arrival-name">Bermuda Cargo Grafite</div>
+          <div class="arrival-price">R$ 159,90</div>
+        </div>
+        <div class="arrival-cat">Masculino · Bottoms</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator" id="scrollIndicator">
+    <div class="scroll-dot active" onclick="scrollTo(0)"></div>
+    <div class="scroll-dot" onclick="scrollTo(1)"></div>
+    <div class="scroll-dot" onclick="scrollTo(2)"></div>
+    <div class="scroll-dot" onclick="scrollTo(3)"></div>
+    <div class="scroll-dot" onclick="scrollTo(4)"></div>
+  </div>
+</section>
+
+<!-- PROMO -->
+<div class="promo-section reveal">
+  <div class="promo-left">
+    <div class="promo-tag">Temporada</div>
+    <div class="promo-title">SALE<br><span class="outline">ATÉ<br>50%</span></div>
+    <p class="promo-desc">Peças selecionadas com desconto. Estoque limitado — quem vê primeiro, leva.</p>
+    <a href="#" class="btn-black"><span>Ver Ofertas</span></a>
+  </div>
+  <div class="promo-right">
+    <div class="promo-tag">Chegou</div>
+    <div class="promo-title">DROP<br><span class="outline">SS25</span></div>
+    <p class="promo-desc">A nova coleção chegou. Peças pensadas pra quem se move rápido e vive no próprio ritmo.</p>
+    <a href="promo.html" class="btn-black"><span>Ver Coleção</span></a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-name">HUVR</div>
+      <p class="footer-tagline">Streetwear & Skate Culture. Feito pra quem vive na rua e não pede licença pra existir.</p>
+      <div class="social-links">
+        <a href="#" class="social-link" title="Instagram">ig</a>
+        <a href="#" class="social-link" title="TikTok">tk</a>
+        <a href="#" class="social-link" title="Pinterest">pt</a>
+        <a href="#" class="social-link" title="YouTube">yt</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Loja</div>
+      <ul class="footer-links">
+        <li><a href="produtos.html">Masculino</a></li>
+        <li><a href="produtos.html">Feminino</a></li>
+        <li><a href="produtos.html">Skate</a></li>
+        <li><a href="produtos.html">Acessórios</a></li>
+        <li><a href="promo.html">Sale</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Ajuda</div>
+      <ul class="footer-links">
+        <li><a href="contato.html">Rastrear pedido</a></li>
+        <li><a href="sobre.html">Troca & Devolução</a></li>
+        <li><a href="contato.html">Guia de tamanhos</a></li>
+        <li><a href="sobre.html">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Empresa</div>
+      <ul class="footer-links">
+        <li><a href="sobre.html">Sobre nós</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="contato.html">Trabalhe conosco</a></li>
+        <li><a href="contato.html">Seja um revendedor</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 HUVR. Todos os direitos reservados.</span>
+    <span><a href="">Privacidade</a> · <a href="#">Termos</a></span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
