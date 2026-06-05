@@ -19,7 +19,9 @@ if (carrinho.length === 0) {
             </div>
         `;
 
-    });
+    }); // fecha o forEach
+
+} // fecha o else
 
 const clearCart =
     document.getElementById("clearCart");
@@ -31,5 +33,3 @@ clearCart.addEventListener("click", () => {
     location.reload();
 
 });
-
-}
